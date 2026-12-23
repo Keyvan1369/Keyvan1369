@@ -1,9 +1,4 @@
-<<<<<<< HEAD
-=======
-![Keyvan Hojabr - Backend & Cloud](./banner.png)
-
-# Hi, I'm Keyvan Hojabr
->>>>>>> 21b0e0c (update_23122026.1)
+![Keyvan Hojabr - Backend & Cloud](./banner.png.png)
 
 # Hi, I'm Keyvan Hojabr 👋
 
