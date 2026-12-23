@@ -1,4 +1,4 @@
-![Keyvan Hojabr - Backend & Cloud](./banner.png.png)
+![Keyvan Hojabr - Backend & Cloud](./banner1)
 
 # Hi, I'm Keyvan Hojabr 👋
 
